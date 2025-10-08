@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f9ff;
+  color: #333;
+}
+
+header {
+  background: #0078d7;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+nav {
+  background: #222;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #0078d7;
+  margin-bottom: 25px;
+}
+
+.skills-category {
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.skills-category h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.skills-category ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills-category li {
+  background: #e3f2fd;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: #0078d7;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-icons {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.contact-icons a {
+  color: #0078d7;
+  font-size: 2rem;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+.contact-icons a:hover {
+  color: #005fa3;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+a {
+  color: #0078d7;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
